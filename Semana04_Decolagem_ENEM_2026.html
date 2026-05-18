@@ -37,41 +37,29 @@ body{font-family:'DM Sans',sans-serif;background:#F0ECE4;color:var(--navy);line-
 .bloco-area{font-size:8px;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
 .bloco-h{font-size:8.5px;font-weight:600;opacity:.7}
 .bloco-desc{font-size:8px;line-height:1.3;color:#475569;margin-top:2px}
-.areas{display:flex;flex-direction:column;gap:14px;padding:18px 24px 0}
-.area-card{border-radius:10px;border:1px solid var(--border);overflow:hidden;background:#fff}
-.area-header{padding:12px 16px 10px}
-.area-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;margin-bottom:2px}
-.area-habs{font-size:10.5px;font-weight:600;margin-bottom:3px;opacity:.85}
+.areas{display:flex;flex-direction:column;gap:24px;padding:18px 24px 0}
+.area-card{border-radius:12px;border:1px solid var(--border);background:#fff;overflow:hidden}
+.area-header{padding:16px 20px 12px}
+.area-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;margin-bottom:3px}
+.area-habs{font-size:10.5px;font-weight:600;margin-bottom:4px;opacity:.85}
 .area-foco{font-size:11.5px;color:#475569;font-style:italic}
-.area-body{padding:12px 16px}
-.area-tbl{width:100%;border-collapse:collapse;font-size:11.5px;margin-bottom:10px}
-.tbl-key{font-weight:600;color:var(--navy);padding:5px 8px 5px 0;width:18%;vertical-align:top;white-space:nowrap;border-bottom:1px solid var(--border)}
-.tbl-val{padding:5px 0 5px 4px;color:#334155;border-bottom:1px solid var(--border);line-height:1.55}
+.area-body{padding:16px 20px}
+.area-tbl{width:100%;border-collapse:collapse;font-size:11.5px;margin-bottom:14px}
+.tbl-key{font-weight:600;color:var(--navy);padding:9px 10px 9px 0;width:16%;vertical-align:top;white-space:nowrap;border-bottom:1px solid var(--border)}
+.tbl-val{padding:9px 0 9px 6px;color:#334155;border-bottom:1px solid var(--border);line-height:1.6;word-break:break-word}
 .tbl-val a{color:#1E40AF;font-weight:500;text-decoration:none}
-.tbl-val a:hover{text-decoration:underline}
-.obs-box{display:flex;gap:7px;align-items:flex-start;background:#F8FAFC;border-radius:6px;padding:9px 11px;font-size:11px;color:#475569;margin-bottom:10px;line-height:1.55;border-left:3px solid var(--border)}
-.obs-icon{font-size:13px;flex-shrink:0}
-.itens-block{background:#F1F5F9;border-radius:6px;padding:9px 11px}
-.itens-title{font-size:9.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px}
-.item-tri{display:grid;grid-template-columns:90px 1fr auto;gap:8px;align-items:start;padding:6px 0;border-bottom:1px dashed var(--border);font-size:10.5px}
-.item-tri:last-child{border-bottom:none}
-.item-hab{font-weight:700;color:var(--navy);font-family:'DM Mono',monospace}
-.item-meta{color:#334155}
-.item-badges{display:flex;gap:3px;flex-wrap:wrap;align-items:center}
-.item-badge{font-size:8.5px;font-weight:500;padding:2px 6px;border-radius:99px;white-space:nowrap}
-.warn{color:#EA580C;font-weight:700}
-.legenda{margin:20px 24px 0;background:#fff;border-radius:10px;border:1px solid var(--border);padding:18px 20px}
-.legenda-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--navy);margin-bottom:14px}
-.legenda-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:12px}
-.leg-card{background:#F8FAFC;border-radius:8px;border:1px solid var(--border);padding:12px 14px}
-.leg-param{font-family:'Playfair Display',serif;font-size:28px;font-weight:700;line-height:1;margin-bottom:3px}
-.leg-nome{font-size:10px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
-.leg-desc{font-size:11px;color:#334155;line-height:1.55;margin-bottom:8px}
-.leg-desc code{font-family:'DM Mono',monospace;font-size:.92em;font-weight:700;background:rgba(0,0,0,.06);padding:1px 4px;border-radius:3px}
-.leg-ref{font-family:'DM Mono',monospace;font-size:9.5px;color:var(--muted);background:#fff;border-radius:4px;padding:4px 6px;border:1px solid var(--border)}
-.leg-ref code{font-family:'DM Mono',monospace;font-size:.9em;font-weight:700;background:rgba(0,0,0,.06);padding:1px 3px;border-radius:2px}
-.leg-nota{font-size:11px;color:#475569;background:#F8FAFC;border-radius:6px;padding:8px 12px;border-left:3px solid var(--gold);line-height:1.55}
-.footer{margin:20px 24px 0;padding:14px 0;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+.area-tbl tr:last-child .tbl-key,.area-tbl tr:last-child .tbl-val{border-bottom:none}
+.obs-box{display:flex;gap:8px;align-items:flex-start;background:#F8FAFC;border-radius:8px;padding:12px 14px;font-size:11.5px;color:#475569;line-height:1.6;border-left:3px solid var(--border)}
+.obs-icon{font-size:14px;flex-shrink:0;margin-top:1px}
+.redacao-card{border-radius:12px;border:2px solid #7C3AED;background:#fff;overflow:hidden}
+.redacao-header{padding:16px 20px 12px;background:linear-gradient(135deg,#EDE9FE,#F5F3FF)}
+.redacao-badge{display:inline-block;font-size:9px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#7C3AED;color:#fff;padding:2px 8px;border-radius:99px;margin-bottom:6px}
+.redacao-title{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:#4C1D95;margin-bottom:3px}
+.redacao-comp{font-size:10.5px;font-weight:600;color:#6D28D9;margin-bottom:4px}
+.redacao-foco{font-size:11.5px;color:#5B21B6;font-style:italic;font-weight:500}
+.redacao-body{padding:16px 20px}
+.redacao-obs{border-left:3px solid #7C3AED !important;background:#F5F3FF !important}
+.footer{margin:28px 24px 0;padding:14px 0;border-top:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
 .footer span{font-size:9.5px;color:var(--muted);font-family:'DM Mono',monospace}
 .footer-brand{font-size:9.5px;color:var(--muted);display:flex;align-items:center;gap:5px}
 .fd{width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,var(--nave-blue),var(--nave-purple))}
@@ -79,11 +67,8 @@ body{font-family:'DM Sans',sans-serif;background:#F0ECE4;color:var(--navy);line-
   .grade{grid-template-columns:repeat(4,1fr)}
   .grade-col:nth-child(n+5){display:none}
   .hero-title{font-size:26px}
-  .legenda-grid{grid-template-columns:1fr}
-  .item-tri{grid-template-columns:80px 1fr;grid-template-rows:auto auto}
-  .item-params{grid-column:2}
-}
-</style>
+  .tbl-key{width:22%;white-space:normal}
+}</style>
 </head>
 <body>
 <div class="wrap">
@@ -99,308 +84,21 @@ body{font-family:'DM Sans',sans-serif;background:#F0ECE4;color:var(--navy);line-
   </div>
   <a class="nav-btn" href="Semana05_Decolagem_ENEM_2026.html">Semana 5 →</a>
 </div>
-
 <div class="hero" style="background:#1B5E99">
-  <div class="hero-eye">Fase 1 — Diagnóstico e Base · 01/06 → 12/07/2026</div>
+  <div class="hero-eye">Fase 1 — Diagnóstico e Base · 01/jun → 12/jul/2026</div>
   <div class="hero-title">Semana <span style="color:#E6F1FB">4</span></div>
-  <div class="hero-meta">22–28/jun · 21h de estudo esta semana</div>
-  <div class="hero-pills"><span class="hp">Matemática — H12, H14</span><span class="hp">Ciências da Natureza — H11,H15 (Bio) · H21,H22 (Fís) · H21,H26 (Qui)</span><span class="hp">Ciências Humanas — H15</span><span class="hp">Linguagens — H12, H13, H14</span><span class="hp">Redação — C5</span></div>
+  <div class="hero-meta">22–28/jun · 21h de estudo · Dificuldade 1–2</div>
+  <div class="hero-pills"><span class="hp">MT — C2: H8, H9</span><span class="hp">CN — H14 (Bio) · H5 (Fís) · H24 (Qui)</span><span class="hp">CH — H5★ patrimônio · H6★ cartografia</span><span class="hp">LC — H23★ intro · LEM H7, H8</span><span class="hp">Redação — reescrita Sem 3 · C2+C3</span></div>
 </div>
 <div class="section">
   <div class="sec-title">Grade da semana</div>
   <div class="sec-sub">Blocos por dia — área, carga horária e foco. Domingo é livre.</div>
-  <div class="grade"><div class="grade-col"><div class="grade-dia">Seg 22/06</div><div class="bloco" style="background:#DBEAFE;border:1.5px solid #93C5FD">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#1E40AF">Matemática</span>
-        <span class="bloco-h" style="color:#1E40AF">2h</span>
-      </div>
-      <span class="bloco-desc">Teoria — grandezas e medidas · H12,H14</span>
-    </div><div class="bloco" style="background:#D1FAE5;border:1.5px solid #6EE7B7">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#065F46">Ciências da Natureza</span>
-        <span class="bloco-h" style="color:#065F46">2h</span>
-      </div>
-      <span class="bloco-desc">Bio — H11 (biotecnologia), H15 (modelos celulares)</span>
-    </div></div><div class="grade-col"><div class="grade-dia">Ter 23/06</div><div class="bloco" style="background:#FEF3C7;border:1.5px solid #FCD34D">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#92400E">Ciências Humanas</span>
-        <span class="bloco-h" style="color:#92400E">2h</span>
-      </div>
-      <span class="bloco-desc">H15 — conflitos históricos e avaliação crítica</span>
-    </div><div class="bloco" style="background:#D1FAE5;border:1.5px solid #6EE7B7">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#065F46">Ciências da Natureza</span>
-        <span class="bloco-h" style="color:#065F46">2h</span>
-      </div>
-      <span class="bloco-desc">Fís — H21 (termodinâmica), H22 (radiação)</span>
-    </div></div><div class="grade-col"><div class="grade-dia">Qua 24/06</div><div class="bloco" style="background:#DBEAFE;border:1.5px solid #93C5FD">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#1E40AF">Matemática</span>
-        <span class="bloco-h" style="color:#1E40AF">2h</span>
-      </div>
-      <span class="bloco-desc">Questões — H12 áreas em contexto real</span>
-    </div><div class="bloco" style="background:#EDE9FE;border:1.5px solid #C4B5FD">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#4C1D95">Redação</span>
-        <span class="bloco-h" style="color:#4C1D95">1h</span>
-      </div>
-      <span class="bloco-desc">Proposta de intervenção — os 5 elementos</span>
-    </div></div><div class="grade-col"><div class="grade-dia">Qui 25/06</div><div class="bloco" style="background:#FEF3C7;border:1.5px solid #FCD34D">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#92400E">Ciências Humanas</span>
-        <span class="bloco-h" style="color:#92400E">2h</span>
-      </div>
-      <span class="bloco-desc">H15 — 2º bloco · imperialismo e guerras</span>
-    </div><div class="bloco" style="background:#D1FAE5;border:1.5px solid #6EE7B7">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#065F46">Ciências da Natureza</span>
-        <span class="bloco-h" style="color:#065F46">2h</span>
-      </div>
-      <span class="bloco-desc">Qui — H21 (pilhas e eletrólise), H26 (energia)</span>
-    </div></div><div class="grade-col"><div class="grade-dia">Sex 26/06</div><div class="bloco" style="background:#DBEAFE;border:1.5px solid #93C5FD">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#1E40AF">Matemática</span>
-        <span class="bloco-h" style="color:#1E40AF">2h</span>
-      </div>
-      <span class="bloco-desc">Resolução — escalas e conversão de unidades</span>
-    </div><div class="bloco" style="background:#FFE4E6;border:1.5px solid #FCA5A5">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#9F1239">Linguagens</span>
-        <span class="bloco-h" style="color:#9F1239">1h</span>
-      </div>
-      <span class="bloco-desc">H12, H13 — arte e diversidade cultural</span>
-    </div></div><div class="grade-col"><div class="grade-dia">Sáb 27/06</div><div class="bloco" style="background:#F1EFE8;border:1.5px solid #D1D5DB">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#374151">Revisão</span>
-        <span class="bloco-h" style="color:#374151">1h</span>
-      </div>
-      <span class="bloco-desc">Rev. CH+MT</span>
-    </div><div class="bloco" style="background:#FFE4E6;border:1.5px solid #FCA5A5">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#9F1239">Linguagens</span>
-        <span class="bloco-h" style="color:#9F1239">1h</span>
-      </div>
-      <span class="bloco-desc">H14 — diversidade artística · 2 questões</span>
-    </div></div><div class="grade-col"><div class="grade-dia">Dom 28/06</div><div class="bloco" style="background:#F8FAFC;border:1.5px solid #E2E8F0">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px">
-        <span class="bloco-area" style="color:#94A3B8">Livre</span>
-        <span class="bloco-h" style="color:#94A3B8">—</span>
-      </div>
-      <span class="bloco-desc">Livre / Flex</span>
-    </div></div></div>
+  <div class="grade"><div class="grade-col"><div class="grade-dia">Seg 22/jun</div><div class="bloco" style="background:#DBEAFE;border:1.5px solid #93C5FD"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#1E40AF">Matemática</span><span class="bloco-h" style="color:#1E40AF">2h</span></div><span class="bloco-desc">MT_C2 — H8 geo cotidiano · teoria</span></div><div class="bloco" style="background:#D1FAE5;border:1.5px solid #6EE7B7"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#065F46">Ciências da Natureza</span><span class="bloco-h" style="color:#065F46">2h</span></div><span class="bloco-desc">CN_C4 — H14 fisiologia · fáceis</span></div></div><div class="grade-col"><div class="grade-dia">Ter 23/jun</div><div class="bloco" style="background:#FEF3C7;border:1.5px solid #FCD34D"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#92400E">Ciências Humanas</span><span class="bloco-h" style="color:#92400E">2h</span></div><span class="bloco-desc">CH_C1 — H5★ patrimônio cultural · fáceis</span></div><div class="bloco" style="background:#D1FAE5;border:1.5px solid #6EE7B7"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#065F46">Ciências da Natureza</span><span class="bloco-h" style="color:#065F46">2h</span></div><span class="bloco-desc">CN_C2 — H5 eletricidade Fís · fáceis</span></div></div><div class="grade-col"><div class="grade-dia">Qua 24/jun</div><div class="bloco" style="background:#DBEAFE;border:1.5px solid #93C5FD"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#1E40AF">Matemática</span><span class="bloco-h" style="color:#1E40AF">2h</span></div><span class="bloco-desc">MT_C2 — H8 fáceis + H9 intro</span></div><div class="bloco" style="background:#EDE9FE;border:1.5px solid #C4B5FD"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#4C1D95">Redação</span><span class="bloco-h" style="color:#4C1D95">1h</span></div><span class="bloco-desc">Reescrita da Sem 3 · foco em argumentos</span></div></div><div class="grade-col"><div class="grade-dia">Qui 25/jun</div><div class="bloco" style="background:#FEF3C7;border:1.5px solid #FCD34D"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#92400E">Ciências Humanas</span><span class="bloco-h" style="color:#92400E">2h</span></div><span class="bloco-desc">CH_C2 — H6★ cartografia · fáceis</span></div><div class="bloco" style="background:#D1FAE5;border:1.5px solid #6EE7B7"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#065F46">Ciências da Natureza</span><span class="bloco-h" style="color:#065F46">2h</span></div><span class="bloco-desc">CN_C5 — H24 nomenclatura Qui · médias</span></div></div><div class="grade-col"><div class="grade-dia">Sex 26/jun</div><div class="bloco" style="background:#DBEAFE;border:1.5px solid #93C5FD"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#1E40AF">Matemática</span><span class="bloco-h" style="color:#1E40AF">2h</span></div><span class="bloco-desc">MT_C2 — H9 médias · argumentação geo</span></div><div class="bloco" style="background:#FFE4E6;border:1.5px solid #FCA5A5"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#9F1239">Linguagens</span><span class="bloco-h" style="color:#9F1239">1h</span></div><span class="bloco-desc">LC_C7 — H23★ argumentação · intro</span></div></div><div class="grade-col"><div class="grade-dia">Sáb 27/jun</div><div class="bloco" style="background:#F1EFE8;border:1.5px solid #D1D5DB"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#374151">Revisão</span><span class="bloco-h" style="color:#374151">1h</span></div><span class="bloco-desc">Rev. erros MT + CN · checklist</span></div><div class="bloco" style="background:#E0F2FE;border:1.5px solid #7DD3FC"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#0369A1">LEM (Ing. ou Esp.)</span><span class="bloco-h" style="color:#0369A1">1h</span></div><span class="bloco-desc">H7★, H8★ intro · fáceis</span></div><div class="bloco" style="background:#FEF3C7;border:1.5px solid #FCD34D"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#92400E">Fil/Soc</span><span class="bloco-h" style="color:#92400E">1h</span></div><span class="bloco-desc">Repertório — patrimônio e memória</span></div></div><div class="grade-col"><div class="grade-dia">Dom 28/jun</div><div class="bloco" style="background:#F8FAFC;border:1.5px solid #E2E8F0"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2px"><span class="bloco-area" style="color:#94A3B8">Livre</span><span class="bloco-h" style="color:#94A3B8">—</span></div><span class="bloco-desc">Livre / Flex</span></div></div></div>
 </div>
 <div class="areas">
-  <div class="sec-title">Detalhamento por área</div>
-  <div class="area-card" style="border-top:4px solid #1E40AF">
-      <div class="area-header" style="background:#DBEAFE">
-        <div class="area-title" style="color:#1E40AF">Matemática</div>
-        <div class="area-habs" style="color:#1E40AF">Habilidades: H12, H14</div>
-        <div class="area-foco">Grandezas e Medidas — contexto real e intervenção</div>
-      </div>
-      <div class="area-body">
-        <table class="area-tbl"><tr><td class="tbl-key">Segunda</td><td class="tbl-val">H12: grandezas em situações reais — cálculo de área e volume de embalagens, terrenos e reservatórios.</td></tr><tr><td class="tbl-key">Quarta</td><td class="tbl-val">H12: 3 questões de provas anteriores. Foco em conversão de unidades (m² para cm², litro para m³).</td></tr><tr><td class="tbl-key">Sexta</td><td class="tbl-val">H14: projetos de intervenção — leitura de planta baixa com escala. 2 questões.</td></tr></table>
-        <div class="obs-box"><span class="obs-icon">💡</span><span>H14=9 itens — muito contextualizado. Exige leitura atenta do enunciado e conversão correta de unidades.</span></div>
-        <div class="itens-block"><div class="itens-title">📋 Itens TRI recomendados</div><div class="item-tri">
-      <span class="item-hab">H12</span>
-      <span class="item-meta">2020 · Pos.144 · Gab:<strong>B</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H12</span>
-      <span class="item-meta">2022 · Pos.164 · Gab:<strong>B</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H14</span>
-      <span class="item-meta">2020 · Pos.173 · Gab:<strong>C</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div></div>
-      </div>
-    </div><div class="area-card" style="border-top:4px solid #065F46">
-      <div class="area-header" style="background:#D1FAE5">
-        <div class="area-title" style="color:#065F46">Ciências da Natureza</div>
-        <div class="area-habs" style="color:#065F46">Habilidades: H11,H15 (Bio) · H21,H22 (Fís) · H21,H26 (Qui)</div>
-        <div class="area-foco">Biotecnologia + Termodinâmica + Energia</div>
-      </div>
-      <div class="area-body">
-        <table class="area-tbl"><tr><td class="tbl-key">Seg — Biologia</td><td class="tbl-val">H11: OGMs, vacinas de mRNA e terapia gênica — aspectos éticos. H15: esquemas celulares e metabolismo.</td></tr><tr><td class="tbl-key">Ter — Física</td><td class="tbl-val">H21: calor, gases ideais e leis da termodinâmica. H22: radioatividade — tipos de emissão e meia-vida.</td></tr><tr><td class="tbl-key">Qui — Química</td><td class="tbl-val">H21: pilhas e eletrólise — reações de oxirredução. H26: recursos energéticos e impactos socioeconômicos.</td></tr></table>
-        <div class="obs-box"><span class="obs-icon">💡</span><span>H22=9 e H21=9 — radioatividade e termodinâmica são recorrentes. Contextualizar com medicina nuclear e energia.</span></div>
-        <div class="itens-block"><div class="itens-title">📋 Itens TRI recomendados</div><div class="item-tri">
-      <span class="item-hab">H11</span>
-      <span class="item-meta">2021 · Pos.112 · Gab:<strong>E</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#F1F5F9;color:#64748b">Discriminação moderada</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H15</span>
-      <span class="item-meta">2020 · Pos.122 · Gab:<strong>C</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#F1F5F9;color:#64748b">Discriminação moderada</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H22</span>
-      <span class="item-meta">2019 · Pos.98 · Gab:<strong>E</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H22</span>
-      <span class="item-meta">2023 · Pos.117 · Gab:<strong>A</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H26</span>
-      <span class="item-meta">2024 · Pos.92 · Gab:<strong>C</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H26</span>
-      <span class="item-meta">2019 · Pos.115 · Gab:<strong>A</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#F1F5F9;color:#64748b">Discriminação moderada</span>
-        
-      </span>
-    </div></div>
-      </div>
-    </div><div class="area-card" style="border-top:4px solid #92400E">
-      <div class="area-header" style="background:#FEF3C7">
-        <div class="area-title" style="color:#92400E">Ciências Humanas</div>
-        <div class="area-habs" style="color:#92400E">Habilidades: H15</div>
-        <div class="area-foco">Conflitos históricos — avaliação crítica ao longo do tempo</div>
-      </div>
-      <div class="area-body">
-        <table class="area-tbl"><tr><td class="tbl-key">Terça</td><td class="tbl-val">H15: conquista da América, escravidão, imperialismo, guerras e Guerra Fria — síntese avaliativa.</td></tr><tr><td class="tbl-key">Quinta</td><td class="tbl-val">H15: 3 questões de provas anteriores. Relacionar múltiplos conflitos em linha do tempo.</td></tr><tr><td class="tbl-key">Sábado</td><td class="tbl-val">Revisão: 1 questão H15 + 1 questão H11 (práticas de grupos sociais).</td></tr></table>
-        <div class="obs-box"><span class="obs-icon">💡</span><span>H15=12 e H11=12 — empatadas em 3º lugar de CH. H15 exige maior nível de síntese histórica.</span></div>
-        <div class="itens-block"><div class="itens-title">📋 Itens TRI recomendados</div><div class="item-tri">
-      <span class="item-hab">H15</span>
-      <span class="item-meta">2024 · Pos.64 · Gab:<strong>C</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H15</span>
-      <span class="item-meta">2024 · Pos.57 · Gab:<strong>D</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H11</span>
-      <span class="item-meta">2019 · Pos.62 · Gab:<strong>E</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H11</span>
-      <span class="item-meta">2019 · Pos.64 · Gab:<strong>C</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div></div>
-      </div>
-    </div><div class="area-card" style="border-top:4px solid #9F1239">
-      <div class="area-header" style="background:#FFE4E6">
-        <div class="area-title" style="color:#9F1239">Linguagens</div>
-        <div class="area-habs" style="color:#9F1239">Habilidades: H12, H13, H14</div>
-        <div class="area-foco">Textos artísticos — arte, diversidade e preconceitos</div>
-      </div>
-      <div class="area-body">
-        <table class="area-tbl"><tr><td class="tbl-key">Sexta</td><td class="tbl-val">H12+H13: funções da arte e produções artísticas como explicação de culturas e padrões de beleza.</td></tr><tr><td class="tbl-key">Sábado</td><td class="tbl-val">H14: diversidade artística e inter-relações de grupos sociais e étnicos. 2 questões.</td></tr></table>
-        <div class="obs-box"><span class="obs-icon">💡</span><span>H14=11 e H13=10 — bloco de artes tem peso relevante. Contextualizar com música, cinema e artes visuais.</span></div>
-        <div class="itens-block"><div class="itens-title">📋 Itens TRI recomendados</div><div class="item-tri">
-      <span class="item-hab">H12</span>
-      <span class="item-meta">2021 · Pos.18 · Gab:<strong>D</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#FEF3C7;color:#92400E">🟡 Médio</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H12</span>
-      <span class="item-meta">2024 · Pos.43 · Gab:<strong>E</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#F1F5F9;color:#64748b">Discriminação moderada</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H13</span>
-      <span class="item-meta">2024 · Pos.16 · Gab:<strong>D</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#FEF3C7;color:#92400E">🟡 Médio</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H13</span>
-      <span class="item-meta">2023 · Pos.38 · Gab:<strong>A</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H14</span>
-      <span class="item-meta">2021 · Pos.23 · Gab:<strong>B</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div><div class="item-tri">
-      <span class="item-hab">H14</span>
-      <span class="item-meta">2024 · Pos.8 · Gab:<strong>B</strong></span>
-      <span class="item-badges">
-        <span class="item-badge" style="background:#D1FAE5;color:#065F46">🟢 Fácil</span>
-        <span class="item-badge" style="background:#EDE9FE;color:#4C1D95">⭐ Alta discriminação</span>
-        
-      </span>
-    </div></div>
-      </div>
-    </div><div class="area-card" style="border-top:4px solid #4C1D95">
-      <div class="area-header" style="background:#EDE9FE">
-        <div class="area-title" style="color:#4C1D95">Redação</div>
-        <div class="area-habs" style="color:#4C1D95">Competências: C5</div>
-        <div class="area-foco">Proposta de intervenção — os 5 elementos obrigatórios</div>
-      </div>
-      <div class="area-body">
-        <table class="area-tbl"><tr><td class="tbl-key">Quarta</td><td class="tbl-val">Escrever apenas o parágrafo de conclusão com os 5 elementos: ação, agente, meio, finalidade e efeito.</td></tr><tr><td class="tbl-key">Atividade</td><td class="tbl-val">Comparar proposta vaga vs. proposta completa. Identificar qual elemento está faltando.</td></tr><tr><td class="tbl-key">Critério</td><td class="tbl-val">A AÇÃO está explícita e separada da finalidade? O agente é específico? Respeita direitos humanos?</td></tr></table>
-        <div class="obs-box"><span class="obs-icon">💡</span><span>Em 2025, ausência de AÇÃO explícita passou a custar até 120 pts em C5. A ação não pode ser implícita.</span></div>
-        
-      </div>
-    </div>
+  <div class="sec-title" style="padding:0">Detalhamento por área</div>
+  <div class="area-card" style="border-top:4px solid #1E40AF"><div class="area-header" style="background:#DBEAFE"><div class="area-title" style="color:#1E40AF">Matemática</div><div class="area-habs" style="color:#1E40AF">C2: H8, H9 — Geometria aplicada e argumentação</div><div class="area-foco">Resolver problemas com áreas, volumes e semelhança no cotidiano</div></div><div class="area-body"><table class="area-tbl"><tr><td class="tbl-key">Segunda</td><td class="tbl-val">Estudar H8: áreas de figuras planas (triângulo, trapézio, círculo), volumes e semelhança de triângulos. Produzir um resumo com as fórmulas mais cobradas no ENEM.</td></tr><tr><td class="tbl-key">Quarta</td><td class="tbl-val">Abra o arquivo <strong>MT_C2_NAVE.pdf</strong>. H8: resolva as questões <strong>fáceis</strong>. H9 (intro): leia o tema — geometria como argumento em problemas do cotidiano — e resolva 2 questões fáceis.</td></tr><tr><td class="tbl-key">Sexta</td><td class="tbl-val">Abra o arquivo <strong>MT_C2_NAVE.pdf</strong>. H9: resolva as questões <strong>médias</strong> em modo autônomo. Identifique qual conceito geométrico cada questão mobiliza.</td></tr><tr><td class="tbl-key">Sábado</td><td class="tbl-val">Revise erros desta semana. Registre no checklist.</td></tr></table><div class="obs-box"><span class="obs-icon">💡</span><span>H8 e H9 são Média prioridade (10 itens cada) — aparecem em quase todas as provas. Com H6 e H7 da semana passada, você fecha o bloco de Espaço e Forma nas próximas duas semanas.</span></div></div></div><div class="area-card" style="border-top:4px solid #065F46"><div class="area-header" style="background:#D1FAE5"><div class="area-title" style="color:#065F46">Ciências da Natureza</div><div class="area-habs" style="color:#065F46">H14 (Bio) · H5 (Fís) · H24 (Qui)</div><div class="area-foco">Fisiologia avançada · eletricidade doméstica · nomenclatura química</div></div><div class="area-body"><table class="area-tbl"><tr><td class="tbl-key">Seg — Bio</td><td class="tbl-val">Abra o arquivo <strong>CN_C4_NAVE.pdf</strong>. H14: fisiologia humana — homeostase, sistema imune, hormônios. Resolva as questões <strong>fáceis</strong>. Foque em entender o mecanismo, não memorizar nomes.</td></tr><tr><td class="tbl-key">Ter — Física</td><td class="tbl-val">Abra o arquivo <strong>CN_C2_NAVE.pdf</strong>. H5: circuitos domésticos, Lei de Ohm, potência elétrica e dimensionamento. Resolva as questões <strong>fáceis</strong>.</td></tr><tr><td class="tbl-key">Qui — Química</td><td class="tbl-val">Abra o arquivo <strong>CN_C5_NAVE.pdf</strong>. H24: nomenclatura IUPAC, fórmulas moleculares e equações químicas. Resolva as questões <strong>médias</strong> — avance no nível desta habilidade.</td></tr></table><div class="obs-box"><span class="obs-icon">💡</span><span>H14 (fisiologia) é Média prioridade — aparece todo ano. H5 (eletricidade) também é Média. H24 você já trabalhou nas semanas 1 e 2 com fáceis — as médias são o próximo passo natural.</span></div></div></div><div class="area-card" style="border-top:4px solid #92400E"><div class="area-header" style="background:#FEF3C7"><div class="area-title" style="color:#92400E">Ciências Humanas</div><div class="area-habs" style="color:#92400E">H5★ (patrimônio) · H6★ (cartografia)</div><div class="area-foco">Duas habilidades Alta prioridade — patrimônio cultural e leitura de mapas</div></div><div class="area-body"><table class="area-tbl"><tr><td class="tbl-key">Terça</td><td class="tbl-val">Abra o arquivo <strong>CH_C1_NAVE.pdf</strong>. H5: manifestações e representações da diversidade do patrimônio cultural. Resolva as questões <strong>fáceis</strong>. Identifique: a questão trata de patrimônio material ou imaterial?</td></tr><tr><td class="tbl-key">Quinta</td><td class="tbl-val">Abra o arquivo <strong>CH_C2_NAVE.pdf</strong>. H6: interpretação de representações gráficas e cartográficas. Resolva as questões <strong>fáceis</strong>. Identifique o tipo de mapa em cada questão (temático, político, físico).</td></tr><tr><td class="tbl-key">Sábado</td><td class="tbl-val">Filosofia/Sociologia como repertório — leia 1 texto sobre patrimônio imaterial brasileiro (exemplos: maracatu, festa do bumba-meu-boi, capoeira). Conecte ao que estudou em H5.</td></tr></table><div class="obs-box"><span class="obs-icon">💡</span><span>H5 (13 itens) e H6 (11 itens) são as duas habilidades de maior peso fora do bloco Natureza/Ambiente em CH. Quem lê bem mapas e fontes culturais já resolve ~16% da prova de Humanas.</span></div></div></div><div class="area-card" style="border-top:4px solid #9F1239"><div class="area-header" style="background:#FFE4E6"><div class="area-title" style="color:#9F1239">Linguagens</div><div class="area-habs" style="color:#9F1239">H23★ (argumentação) — intro</div><div class="area-foco">Inferir objetivos do autor e estratégias argumentativas (12 itens históricos)</div></div><div class="area-body"><table class="area-tbl"><tr><td class="tbl-key">Sexta</td><td class="tbl-val">Abra o arquivo <strong>LC_C7_NAVE.pdf</strong>. H23: objetivos do produtor do texto e procedimentos argumentativos. Leia o tema e resolva as questões <strong>fáceis</strong>. Pergunte em cada questão: o que o autor quer convencer?</td></tr><tr><td class="tbl-key">Sábado</td><td class="tbl-val">LEM (Inglês ou Espanhol): abra o arquivo correspondente. H7: estruturas linguísticas e função social do texto. H8: diversidade cultural e linguística em LEM. Resolva as questões <strong>fáceis</strong> — 1 sessão.</td></tr></table><div class="obs-box"><span class="obs-icon">💡</span><span>H23 é Alta prioridade em LC (12 itens). Dominar a leitura argumentativa é transversal — ajuda em CH, LC e na própria redação. Comece devagar: questões fáceis antes de avançar para as médias.</span></div></div></div><div class="redacao-card"><div class="redacao-header"><div class="redacao-badge">Trilha de Redação</div><div class="redacao-title">Redação</div><div class="redacao-comp">Competências: C2 + C3</div><div class="redacao-foco">Reescrita da 1ª produção — foco nos argumentos</div></div><div class="redacao-body"><table class="area-tbl"><tr><td class="tbl-key">Quarta</td><td class="tbl-val">Releia a redação que você escreveu na Semana 3. Reescreva os <strong>dois parágrafos de desenvolvimento</strong> com argumentos mais sólidos. Use repertório: dado, exemplo histórico ou conceito sociológico.</td></tr><tr><td class="tbl-key">Critério C2</td><td class="tbl-val">C2 cobra desenvolvimento do tema com argumentos consistentes. Verifique: cada argumento tem um <strong>porque</strong> explicado? Evite afirmações sem sustentação.</td></tr><tr><td class="tbl-key">Critério C3</td><td class="tbl-val">C3 cobra coesão. Verifique: os conectivos estão corretos? "Portanto", "além disso", "no entanto" — cada um tem uma função. Não use "e" para tudo.</td></tr></table><div class="obs-box redacao-obs"><span class="obs-icon">💡</span><span>Reescrever é mais eficiente do que escrever uma nova redação neste momento. Um parágrafo bem reescrito ensina mais do que uma redação nova apressada.</span></div></div></div>
 </div>
-
 <div class="footer">
   <span>Decolagem ENEM 2026 · Semana 4 · 22–28/jun</span>
   <div class="footer-brand"><div class="fd"></div>NAVE · Prof. Robson Carneiro</div>
